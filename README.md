@@ -65,6 +65,32 @@ I actively contribute to AI researchers, open research groups, and frontier proj
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3 align="center">🛠️ <a href="https://github.com/shubhransh-gupta/pr-forge">PR Forge</a></h3>
+      <p align="center"><b>Autonomous PR-to-Code Agent & GitHub Marketplace Action</b></p>
+      <p>Autonomous AI engineer that converts GitHub Issues into verified, tested Pull Requests in minutes. Features Xcode 27 / Swift 6 test runners, Figma spec extraction, iterative compiler diagnostics healing, and automatic branch PR deployment.</p>
+      <p align="center">
+        <code>GitHub Action</code> · <code>Swift / Xcode</code> · <code>Python</code> · <code>Marketplace @v1</code>
+      </p>
+      <p align="center">
+        <a href="https://github.com/shubhransh-gupta/pr-forge"><b>[GitHub Marketplace]</b></a> ·
+        <a href="https://pypi.org/project/pr-forge-ai/"><b>[PyPI Package]</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 <a href="https://github.com/shubhransh-gupta/patch-pilot">Patch Pilot</a></h3>
+      <p align="center"><b>Self-Healing Test-Driven Bug Patching Agent</b></p>
+      <p>Autonomous code-healing engine with universal model support (Claude, GPT-4o, Gemini 2.5, DeepSeek, Ollama). Automatically diagnoses bug reports, executes test runners (Swift SPM, Xcode, Fastlane, Pytest, Cargo), and iteratively patches code until all tests pass.</p>
+      <p align="center">
+        <code>Self-Healing Agent</code> · <code>Swift Test / Fastlane</code> · <code>Multi-LLM</code> · <code>CLI</code>
+      </p>
+      <p align="center">
+        <a href="https://github.com/shubhransh-gupta/patch-pilot"><b>[Explore Repository]</b></a> ·
+        <a href="https://agent-docs-coral.vercel.app#patch-pilot"><b>[Interactive Docs]</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center">⚡ <a href="https://github.com/shubhransh-gupta/toknt">toknt</a></h3>
       <p align="center"><b>AI Context & Token Optimizer for Autonomous Agents</b></p>
       <p>High-efficiency, local-first context compression engine for frontier AI coding assistants (Cursor, Claude Code, OpenAI Codex). Dynamically parses AST trees and strips redundant context, cutting prompt latency and token burn by up to 60%.</p>
@@ -251,6 +277,39 @@ Featured merged contributions across core compiler runtimes, on-device GPU accel
 <img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 
 <br/>
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/cyber-divider.svg" width="100%" height="20" alt="Cyber Divider"/>
+</div>
+
+## 🌟 ✦ Open Source Leadership & GitHub Stars Nomination
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <br/>
+      <a href="https://stars.github.com/nominate">
+        <img src="https://img.shields.io/badge/GITHUB_STARS_PROGRAM-COMMUNITY_NOMINEE-EA4AAA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub Stars Program"/>
+      </a>
+      <br/><br/>
+      <h3>⚡ Empowering the Global Open-Source & Apple Developer Ecosystem</h3>
+      <p>
+        From upstream contributions in <b>Apple (mlx-swift, Swift Toolchain)</b> and <b>Google (osv-scanner)</b> to building autonomous developer tools like <b><a href="https://github.com/shubhransh-gupta/pr-forge">PR Forge</a></b> and <b><a href="https://github.com/shubhransh-gupta/patch-pilot">Patch Pilot</a></b>, my mission is to eliminate developer toil and engineer high-performance native systems.
+      </p>
+      <p>
+        <i>If my open-source tools, CI/CD automations, or Swift technical guides have saved you engineering hours or helped your team:</i>
+      </p>
+      <a href="https://stars.github.com/nominate">
+        <img src="https://img.shields.io/badge/NOMINATE_FOR_GITHUB_STARS-stars.github.com%2Fnominate-FFD700?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" alt="Nominate for GitHub Stars"/>
+      </a>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
 </div>
 
