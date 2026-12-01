@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 185" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00F5FF"/>
+    </linearGradient>
+    <linearGradient id="scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00F5FF"/>
+    </linearGradient>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="856" height="181" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes scanY {
+      0% { transform: translateY(-45px); }
+      100% { transform: translateY(205px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.45; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+    @keyframes orbitCW {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes orbitCCW {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes eq1 { 0%, 100% { height: 10px; y: 146px; } 50% { height: 28px; y: 128px; } }
+    @keyframes eq2 { 0%, 100% { height: 24px; y: 132px; } 50% { height: 12px; y: 144px; } }
+    @keyframes eq3 { 0%, 100% { height: 14px; y: 142px; } 50% { height: 32px; y: 124px; } }
+    @keyframes eq4 { 0%, 100% { height: 28px; y: 128px; } 50% { height: 10px; y: 146px; } }
+    @keyframes eq5 { 0%, 100% { height: 16px; y: 140px; } 50% { height: 26px; y: 130px; } }
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 60; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .scanline { animation: scanY 4.5s linear infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .live-ring { animation: pulseDot 1.8s ease-in-out infinite; transform-origin: 28px 26px; }
+    .orbit-1 { animation: orbitCW 14s linear infinite; transform-origin: 760px 80px; }
+    .orbit-2 { animation: orbitCCW 9s linear infinite; transform-origin: 760px 80px; }
+    .flow-line { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
+    .b1 { animation: eq1 1.1s ease-in-out infinite; }
+    .b2 { animation: eq2 0.9s ease-in-out infinite; }
+    .b3 { animation: eq3 1.3s ease-in-out infinite; }
+    .b4 { animation: eq4 1.0s ease-in-out infinite; }
+    .b5 { animation: eq5 1.2s ease-in-out infinite; }
+    .label { font: 700 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #00F5FF; letter-spacing: 0.08em; }
+    .val { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }
+    .hdr { font: 700 11px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94A3B8; letter-spacing: 0.12em; }
+  </style>
+
+  <!-- Card Background & Border -->
+  <rect x="2" y="2" width="856" height="181" rx="12" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="1.5"/>
+
+  <!-- Subtle Grid + Scanning Laser inside Clip -->
+  <g clip-path="url(#card-clip)">
+    <path d="M0 46 H860 M0 92 H860 M0 138 H860 M170 0 V185 M340 0 V185 M510 0 V185 M680 0 V185" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    <rect x="0" y="0" width="860" height="40" fill="url(#scan-grad)" class="scanline"/>
+  </g>
+
+  <!-- Top Terminal Bar -->
+  <circle cx="28" cy="26" r="7" fill="#10B981" fill-opacity="0.25" class="live-ring"/>
+  <circle cx="28" cy="26" r="3.5" fill="#10B981" filter="url(#neon)"/>
+  <text x="44" y="30" class="hdr">NEURAL_CORE // ONLINE · BENGALURU, IN · OPEN TO HARD PROBLEMS</text>
+  <rect x="498" y="19" width="7" height="13" fill="#00F5FF" class="cursor"/>
+  <line x1="20" y1="44" x2="660" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Spec Rows -->
+  <text x="24" y="72" class="label">ROLE</text>
+  <text x="112" y="72" class="val">Senior Software Engineer @ Coupang (iOS Primarily)</text>
+
+  <text x="24" y="100" class="label">SYSTEMS</text>
+  <text x="112" y="100" class="val">Swift 6 · Concurrency · Metal (MSL) · MLX-Swift · Python · C++</text>
+
+  <text x="24" y="128" class="label">AI / ML</text>
+  <text x="112" y="128" class="val">On-Device LLMs (INT4 / AWQ) · CoreML · Autonomous Multi-Agents</text>
+
+  <text x="24" y="156" class="label">IMPACT</text>
+  <text x="112" y="156" class="val">50M+ Endpoints · 99.9% Reliability · Apple &amp; Google Upstream Merges</text>
+
+  <!-- Data Conduit -->
+  <path d="M645 92 H695" stroke="#00F5FF" stroke-width="1.5" stroke-opacity="0.6" class="flow-line"/>
+
+  <!-- Right Side Animated Neural Orbit -->
+  <g class="orbit-1">
+    <circle cx="760" cy="80" r="46" stroke="#00F5FF" stroke-width="1.2" stroke-dasharray="14 8 4 8" stroke-opacity="0.75"/>
+    <circle cx="806" cy="80" r="3.5" fill="#00F5FF" filter="url(#neon)"/>
+  </g>
+  <g class="orbit-2">
+    <circle cx="760" cy="80" r="31" stroke="#8B5CF6" stroke-width="1.4" stroke-dasharray="10 6" stroke-opacity="0.85"/>
+    <circle cx="729" cy="80" r="3" fill="#8B5CF6" filter="url(#neon)"/>
+  </g>
+  <circle cx="760" cy="80" r="14" fill="#00F5FF" fill-opacity="0.12" stroke="#00F5FF" stroke-width="1.2"/>
+  <circle cx="760" cy="80" r="5" fill="#FFFFFF" filter="url(#neon)"/>
+
+  <!-- Equalizer Bars -->
+  <rect x="734" y="138" width="6" height="18" rx="2" fill="url(#bar-grad)" class="b1"/>
+  <rect x="745" y="132" width="6" height="24" rx="2" fill="url(#bar-grad)" class="b2"/>
+  <rect x="756" y="136" width="6" height="20" rx="2" fill="url(#bar-grad)" class="b3"/>
+  <rect x="767" y="128" width="6" height="28" rx="2" fill="url(#bar-grad)" class="b4"/>
+  <rect x="778" y="134" width="6" height="22" rx="2" fill="url(#bar-grad)" class="b5"/>
+</svg>
