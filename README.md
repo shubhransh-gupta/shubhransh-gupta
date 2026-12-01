@@ -61,9 +61,9 @@
 
 <!-- ⚡ TECH STACK (THEME-AWARE) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,apple,python,pytorch,c,cpp,rust,typescript,fastapi,docker,github,linux&theme=dark&perline=12"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,apple,python,pytorch,c,cpp,rust,typescript,fastapi,docker,github,linux&theme=light&perline=12"/>
-  <img src="https://skillicons.dev/icons?i=swift,apple,python,pytorch,c,cpp,rust,typescript,fastapi,docker,github,linux&theme=dark&perline=12" alt="Tech Stack"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cpython%2Cpytorch%2Cc%2Ccpp%2Crust%2Creact%2Ctypescript%2Cfastapi%2Cgit%2Cgithub%2Cdocker%2Clinux%2Cvscode&theme=dark&perline=15"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cpython%2Cpytorch%2Cc%2Ccpp%2Crust%2Creact%2Ctypescript%2Cfastapi%2Cgit%2Cgithub%2Cdocker%2Clinux%2Cvscode&theme=light&perline=15"/>
+  <img src="https://skillicons.dev/icons?i=swift,apple,python,pytorch,c,cpp,rust,react,typescript,fastapi,git,github,docker,linux,vscode&theme=dark&perline=15" alt="Tech Stack"/>
 </picture>
 
 <br/><br/>
