@@ -17,15 +17,18 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: shubhransh-gupta
-          outputs: dist/github-contribution-grid-snake.svg?color_snake=#00F5FF&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#00F5FF&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+            dist/github-contribution-grid-snake-light.svg?color_snake=#7C3AED&color_dots=#EBEDF0,#9BE9A8,#40C463,#30A14E,#216E39
 
-      - name: Copy snake to assets
+      - name: Copy snakes to assets
         run: |
           mkdir -p assets
           cp dist/github-contribution-grid-snake.svg assets/github-contribution-grid-snake.svg
+          cp dist/github-contribution-grid-snake-light.svg assets/github-contribution-grid-snake-light.svg
 
-      - name: Commit snake SVG
+      - name: Commit snake SVGs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update contribution snake"
-          file_pattern: assets/github-contribution-grid-snake.svg
+          commit_message: "chore: update contribution snakes"
+          file_pattern: assets/github-contribution-grid-snake*.svg

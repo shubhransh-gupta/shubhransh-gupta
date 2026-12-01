@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="100%" height="20" fill="none">
+  <defs>
+    <linearGradient id="cyber-beam-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse-flare-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#0284C7" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes sweep {
+      0% { transform: translateX(-350px); }
+      100% { transform: translateX(1200px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    .sweep-flare { animation: sweep 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .pulse-node { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; }
+  </style>
+
+  <!-- Ambient background line -->
+  <line x1="0" y1="10" x2="1200" y2="10" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Glowing laser track -->
+  <line x1="60" y1="10" x2="1140" y2="10" stroke="url(#cyber-beam-light)" stroke-width="2"/>
+
+  <!-- Neural Nodes -->
+  <circle cx="600" cy="10" r="5" fill="#0284C7" class="pulse-node"/>
+  <circle cx="600" cy="10" r="2.2" fill="#FFFFFF"/>
+
+  <circle cx="360" cy="10" r="3.5" fill="#7C3AED" class="pulse-node"/>
+  <circle cx="360" cy="10" r="1.5" fill="#FFFFFF"/>
+
+  <circle cx="840" cy="10" r="3.5" fill="#0284C7" class="pulse-node"/>
+  <circle cx="840" cy="10" r="1.5" fill="#FFFFFF"/>
+
+  <!-- Scanning Flare -->
+  <g class="sweep-flare">
+    <ellipse cx="150" cy="10" rx="120" ry="3" fill="url(#pulse-flare-light)"/>
+  </g>
+</svg>
