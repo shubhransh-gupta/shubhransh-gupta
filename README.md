@@ -40,9 +40,9 @@
 </div>
 
 ### 🚀 Featured Builds
-- **[PR Forge](https://github.com/shubhransh-gupta/pr-forge)** — Autonomous Issue-to-PR agent & GitHub Marketplace Action
-- **[Patch Pilot](https://github.com/shubhransh-gupta/patch-pilot)** — Self-healing, test-driven bug patching agent
-- **[toknt](https://github.com/shubhransh-gupta/toknt)** — AST context & token optimizer for AI coding agents
+- **[PR Forge](https://github.com/shubhransh-gupta/pr-forge)** — Token-efficient PR-to-Production autonomous agent & GitHub Marketplace Action
+- **[Smoke Code](https://github.com/shubhransh-gupta/SmokeCode)** — AI code reviewer, blast-radius analyzer & autonomous self-healing agent
+- **[toknt](https://github.com/shubhransh-gupta/toknt)** — Local-first token optimizer, HTTP proxy & AST knowledge graph for AI coding agents
 - **[ShubhranshProxy](https://github.com/shubhransh-gupta/ShubhranshProxy)** — Native Swift 6 macOS HTTP(S) debugging proxy
 
 ### 🌐 Upstream Merges
