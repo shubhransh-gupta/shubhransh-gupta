@@ -40,6 +40,7 @@
 </div>
 
 ### 🚀 Featured Builds
+- **[MadCat](https://github.com/shubhransh-gupta/madcat)** — Agent-agnostic 7-gate Agile feature & Firebase Crashlytics skill for 1:1 Android, iOS & Web parity (Claude Code, Cursor, Devin, Antigravity)
 - **[PR Forge](https://github.com/shubhransh-gupta/pr-forge)** — Token-efficient PR-to-Production autonomous agent & GitHub Marketplace Action
 - **[Smoke Code](https://github.com/shubhransh-gupta/SmokeCode)** — AI code reviewer, blast-radius analyzer & autonomous self-healing agent
 - **[toknt](https://github.com/shubhransh-gupta/toknt)** — Local-first token optimizer, HTTP proxy & AST knowledge graph for AI coding agents
