@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- ⚡ ANIMATED CYBER HEADER (DEEP OBSIDIAN GRADIENT FOR CRISP CONTRAST) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,45:0f172a,75:1e1b4b,100:4c1d95&height=185&section=header&text=SHUBHRANSH%20GUPTA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Software%20Engineer%20%40%20Coupang%20(iOS)%20%C2%B7%20Open%20Source%20%C2%B7%20On-Device%20AI&descSize=15&descAlignY=60&descAlign=50&descColor=94a3b8"/>
+<!-- 🌑 CV-INSPIRED ANIMATED 3D ROTATING MOON BANNER -->
+<a href="https://shubhransh.is-a.dev/">
+  <img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/lunar-moon-banner.gif" width="100%" alt="Shubhransh Gupta — Senior iOS Engineer &amp; Mobile Architect"/>
+</a>
 
 <!-- ⚡ ANIMATED TYPING SVG (THEME-AWARE) -->
 <a href="https://git.io/typing-svg">
@@ -88,7 +90,7 @@
   <img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 </picture>
 
-<!-- ⚡ ANIMATED FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,45:0f172a,75:1e1b4b,100:4c1d95&height=95&section=footer&text=ENGINEERING%20ZERO-LATENCY%20INTELLIGENCE&fontSize=16&fontColor=ffffff&animation=fadeIn&fontAlignY=72"/>
+<!-- 🛰️ LUNAR OBSIDIAN FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040404,50:0b1322,100:040404&height=95&section=footer&text=ENGINEERING%20ZERO-LATENCY%20INTELLIGENCE&fontSize=15&fontColor=cfeaff&animation=fadeIn&fontAlignY=72"/>
 
 </div>
