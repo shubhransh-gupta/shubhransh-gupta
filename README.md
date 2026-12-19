@@ -69,17 +69,17 @@
 
 <br/><br/>
 
-<!-- 📡 TELEMETRY (DARK IN DARK MODE, WHITE IN LIGHT MODE, NO TABLE BORDER) -->
+<!-- 📡 TELEMETRY (LUNAR CRATER PALETTE — DARK IN DARK MODE, WHITE IN LIGHT MODE) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=shubhransh-gupta&theme=dark&hide_border=false&border=00F5FF&stroke=00F5FF&ring=8B5CF6&fire=00F5FF&currStreakLabel=00FF9D&sideLabels=E0E7FF&dates=94A3B8&background=090D16"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=shubhransh-gupta&hide_border=false&border=CBD5E1&stroke=0284C7&ring=7C3AED&fire=0284C7&currStreakNum=0F172A&currStreakLabel=059669&sideNums=0F172A&sideLabels=334155&dates=64748B&background=FFFFFF"/>
-    <img height="165" src="https://streak-stats.demolab.com/?user=shubhransh-gupta&theme=dark&hide_border=false&border=00F5FF&stroke=00F5FF&ring=8B5CF6&fire=00F5FF&currStreakLabel=00FF9D&sideLabels=E0E7FF&dates=94A3B8&background=090D16" alt="GitHub Streak"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=shubhransh-gupta&theme=dark&hide_border=false&border=334155&stroke=475569&ring=94A3B8&fire=CFEAFF&currStreakNum=FFFFFF&currStreakLabel=CFEAFF&sideNums=F8FAFC&sideLabels=94A3B8&dates=64748B&background=0B0B0D"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=shubhransh-gupta&hide_border=false&border=CBD5E1&stroke=94A3B8&ring=475569&fire=1E293B&currStreakNum=0F172A&currStreakLabel=334155&sideNums=0F172A&sideLabels=475569&dates=64748B&background=FFFFFF"/>
+    <img height="165" src="https://streak-stats.demolab.com/?user=shubhransh-gupta&theme=dark&hide_border=false&border=334155&stroke=475569&ring=94A3B8&fire=CFEAFF&currStreakNum=FFFFFF&currStreakLabel=CFEAFF&sideNums=F8FAFC&sideLabels=94A3B8&dates=64748B&background=0B0B0D" alt="GitHub Streak"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&theme=dark&hide_border=false&border_color=00F5FF&bg_color=090D16&title_color=00F5FF&text_color=E0E7FF&icon_color=8B5CF6&include_all_commits=true&count_private=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&hide_border=false&border_color=CBD5E1&bg_color=FFFFFF&title_color=0284C7&text_color=0F172A&icon_color=7C3AED&include_all_commits=true&count_private=true"/>
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&theme=dark&hide_border=false&border_color=00F5FF&bg_color=090D16&title_color=00F5FF&text_color=E0E7FF&icon_color=8B5CF6&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&theme=dark&hide_border=false&border_color=334155&bg_color=0B0B0D&title_color=F8FAFC&text_color=CBD5E1&icon_color=94A3B8&ring_color=CFEAFF&include_all_commits=true&count_private=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&hide_border=false&border_color=CBD5E1&bg_color=FFFFFF&title_color=0F172A&text_color=334155&icon_color=475569&ring_color=1E293B&include_all_commits=true&count_private=true"/>
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=shubhransh-gupta&show_icons=true&theme=dark&hide_border=false&border_color=334155&bg_color=0B0B0D&title_color=F8FAFC&text_color=CBD5E1&icon_color=94A3B8&ring_color=CFEAFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   </picture>
 </p>
 
