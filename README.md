@@ -5,20 +5,20 @@
   <img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/lunar-moon-banner.gif" width="100%" alt="Shubhransh Gupta — Senior iOS Engineer &amp; Mobile Architect"/>
 </a>
 
-<!-- ⚡ ANIMATED TYPING SVG (THEME-AWARE) -->
+<!-- ⚡ ANIMATED TYPING SVG (MONOCHROME LUNAR THEME) -->
 <a href="https://git.io/typing-svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=00F5FF&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=0284C7&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=00F5FF&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=F8FAFC&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=0B0B0B&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=F8FAFC&center=true&vCenter=true&width=760&height=42&lines=Crafting+Scalable+Swift+6+%26+Apple+Silicon+Systems+%E2%9A%A1;Optimizing+On-Device+LLMs%2C+MLX-Swift+Kernels+%26+Agents+%F0%9F%A7%A0;Open+Contributor+%C2%B7+Ready+for+Complex+Technical+Challenges+%F0%9F%9B%A1%EF%B8%8F"/>
   </picture>
 </a>
 
-<!-- 🔗 ESSENTIAL LINKS -->
-[![Email](https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-0284C7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:gupta.subhransh@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/shubhransh-gupta/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-SHUBHRANSH.IS--A.DEV-059669?style=for-the-badge&logo=safari&logoColor=white&labelColor=0D1117)](https://shubhransh.is-a.dev/)
-[![Resume](https://img.shields.io/badge/RESUME-VIEW_PDF-D97706?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0D1117)](https://shubhransh.is-a.dev/assets/resume/Shubhransh-Gupta-Resume.pdf)
+<!-- 🔗 ESSENTIAL LINKS (MONOCHROME OBSIDIAN) -->
+[![Email](https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-18181B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090B)](mailto:gupta.subhransh@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-18181B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090B)](https://www.linkedin.com/in/shubhransh-gupta/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-SHUBHRANSH.IS--A.DEV-18181B?style=for-the-badge&logo=safari&logoColor=white&labelColor=09090B)](https://shubhransh.is-a.dev/)
+[![Resume](https://img.shields.io/badge/RESUME-VIEW_PDF-18181B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=09090B)](https://shubhransh.is-a.dev/assets/resume/Shubhransh-Gupta-Resume.pdf)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/cyber-divider.svg"/>
@@ -90,7 +90,7 @@
   <img src="https://raw.githubusercontent.com/shubhransh-gupta/shubhransh-gupta/main/assets/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 </picture>
 
-<!-- 🛰️ LUNAR OBSIDIAN FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040404,50:0b1322,100:040404&height=95&section=footer&text=ENGINEERING%20ZERO-LATENCY%20INTELLIGENCE&fontSize=15&fontColor=cfeaff&animation=fadeIn&fontAlignY=72"/>
+<!-- 🛰️ LUNAR MONOCHROME FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040404,50:111114,100:040404&height=95&section=footer&text=ENGINEERING%20ZERO-LATENCY%20INTELLIGENCE&fontSize=15&fontColor=ffffff&animation=fadeIn&fontAlignY=72"/>
 
 </div>
