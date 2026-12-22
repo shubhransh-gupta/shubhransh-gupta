@@ -42,11 +42,16 @@
 </div>
 
 ### 🚀 Featured Builds
+- **[Courier City](https://github.com/shubhransh-gupta/courier-city)** — Most-starred open-source build (12★): 3D cel-shaded open-world transit simulator of 8 Indian cities in the browser with Three.js & WebGL
 - **[MadCat](https://github.com/shubhransh-gupta/madcat)** — Agent-agnostic 7-gate Agile feature & Firebase Crashlytics skill for 1:1 Android, iOS & Web parity (Claude Code, Cursor, Devin, Antigravity)
 - **[PR Forge](https://github.com/shubhransh-gupta/pr-forge)** — Token-efficient PR-to-Production autonomous agent & GitHub Marketplace Action
 - **[Smoke Code](https://github.com/shubhransh-gupta/SmokeCode)** — AI code reviewer, blast-radius analyzer & autonomous self-healing agent
 - **[toknt](https://github.com/shubhransh-gupta/toknt)** — Local-first token optimizer, HTTP proxy & AST knowledge graph for AI coding agents
 - **[ShubhranshProxy](https://github.com/shubhransh-gupta/ShubhranshProxy)** — Native Swift 6 macOS HTTP(S) debugging proxy
+- **[AuraDesk](https://github.com/shubhransh-gupta/AuraDesk)** — Free & open-source 4K Live Wallpaper, Screen Saver & Lock Screen engine for macOS with 350+ built-in wallpapers
+- **[XLock](https://github.com/shubhransh-gupta/xlock)** — Native macOS Touch ID lock utility so people can watch your AI agent work without touching input
+- **[Agastya](https://github.com/shubhransh-gupta/agastya)** — Open-source, model-agnostic voice & screen AI agent for macOS
+- **[Chai](https://github.com/shubhransh-gupta/chai-lang)** — Compiled, Swift-inspired Hinglish programming language with ARC, GCD, Concurrency, Optionals & Declarative UI
 
 ### 🌐 Upstream Merges
 - **Apple:** [`mlx-swift#481`](https://github.com/ml-explore/mlx-swift/pull/481) · [`#467`](https://github.com/ml-explore/mlx-swift/pull/467) · [`swift-openapi-runtime#214`](https://github.com/apple/swift-openapi-runtime/pull/214) · [`swift-argument-parser#961`](https://github.com/apple/swift-argument-parser/pull/961) · [`swift-protobuf#2159`](https://github.com/apple/swift-protobuf/pull/2159)
